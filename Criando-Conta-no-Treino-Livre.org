@@ -1,0 +1,28 @@
+* Como criar uma conta no Treino Livre do MOJ
+
+As contas do *Treino Livre* são gerenciadas pelo nosso bot [[https://telegram.me/mojinho_bot][Mojinho]] no /Telegram/.
+
+** Passos para criar sua conta
+1. Envie uma mensagem para o Mojinho com o seguinte texto:
+
+   #+BEGIN_EXAMPLE
+   participar treino SuaUniversidade
+   #+END_EXAMPLE
+
+   - Substitua =SuaUniversidade= pela sigla da sua universidade, por exemplo: =UnB=, =UFPR=, =UFMG=, etc.
+   - Se preferir não informar sua universidade, simplesmente envie:
+
+     #+BEGIN_EXAMPLE
+     participar treino
+     #+END_EXAMPLE
+
+2. Aguarde: o bot criará sua conta no treino livre e enviará uma senha para você.
+
+** Observações importantes
+- Guarde sua senha com segurança. Ela é pessoal e não deve ser compartilhada.
+- Seu nome de usuário será o mesmo *@* (username) que você utiliza no Telegram. Se não possuir username, será utilizado o seu identificador numérico do Telegram como login.
+- O Moj registrará também seu *First Name* e *Last Name* conforme estão no Telegram. Recomendamos que você verifique se essas informações estão corretas e adequadas.
+- No momento, não é possível alterar seu login ou seu nome cadastrado.
+
+** Uso da conta
+- Após criar sua conta, você poderá acessar e submeter soluções em todos os problemas do Treino Livre.
